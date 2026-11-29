@@ -1,0 +1,24 @@
+{
+  "name": "spanish-learning-game",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UltimateRich1/spanish-learning-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/UltimateRich1/spanish-learning-game/issues"
+  },
+  "homepage": "https://github.com/UltimateRich1/spanish-learning-game#readme",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
